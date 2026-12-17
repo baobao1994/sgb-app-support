@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12100E">
+<title>隐私政策 · 拾光簿</title>
+<style>
+  :root {
+    --bg: #12100E; --bg2: #1A1714; --card: #211D19; --line: #312B25;
+    --tx: #F4EBE1; --tx2: #A2948A; --tx3: #6B5F56;
+    --ac: #E0A45C; --ac2: #C4803A;
+    color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: radial-gradient(120% 38% at 50% 0, rgba(224,164,92,.12), transparent 68%), var(--bg);
+    color: var(--tx);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    line-height: 1.75;
+    padding: 36px 20px 64px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding-bottom: 20px; border-bottom: 1px solid var(--line); margin-bottom: 28px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .badge {
+    width: 40px; height: 40px; border-radius: 10px;
+    background: linear-gradient(135deg, #2D251E, #15110E);
+    border: 1px solid rgba(240,190,121,.45);
+    display: grid; place-items: center; color: var(--ac); font-size: 18px;
+  }
+  h1 { margin: 0; font-size: 22px; font-weight: 650; }
+  .meta { font-size: 12px; color: var(--tx3); margin-top: 2px; }
+  .lang {
+    display: inline-flex; background: var(--bg2); border: 1px solid var(--line);
+    border-radius: 10px; padding: 3px; gap: 2px;
+  }
+  .lang button {
+    border: 0; background: transparent; color: var(--tx2); font: inherit; font-size: 12px;
+    padding: 6px 12px; border-radius: 7px; cursor: pointer;
+  }
+  .lang button.on {
+    background: linear-gradient(135deg, #F0BE79, var(--ac2));
+    color: #2A1B0C; font-weight: 600;
+  }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+    padding: 20px 22px; margin-bottom: 16px;
+  }
+  h2 { margin: 0 0 10px; font-size: 16px; font-weight: 650; color: var(--tx); }
+  p { margin: 0 0 10px; font-size: 14px; color: var(--tx2); }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 6px 0 0; padding-left: 18px; color: var(--tx2); font-size: 14px; }
+  li { margin-bottom: 6px; }
+  li strong { color: var(--tx); font-weight: 600; }
+  footer {
+    margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--line);
+    font-size: 12px; color: var(--tx3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+  }
+  a { color: var(--ac); text-decoration: none; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="badge" aria-hidden="true">✦</div>
+      <div>
+        <h1 id="pageTitle">拾光簿 · 隐私政策</h1>
+        <div class="meta" id="pageMeta">更新日期：2026-12-15 · 适用版本：2.0</div>
+      </div>
+    </div>
+    <div class="lang" role="tablist" aria-label="Language">
+      <button type="button" class="on" data-lang="zh">中文</button>
+      <button type="button" data-lang="en">English</button>
+    </div>
+  </header>
+
+  <main id="content-zh">
+    <section class="card">
+      <h2>概览</h2>
+      <p>「拾光簿」（Bundle ID：com.mofan.PictureManager）是一个在本机运行的本地网页收藏夹与离线工具箱：不注册账号、不上传内容、所有工具与导入文件均在你的设备上离线运行。</p>
+      <p>本页面说明 App 会接触到哪些数据、权限用途以及它们是否会离开你的设备。</p>
+    </section>
+
+    <section class="card">
+      <h2>一、我们不收集的数据</h2>
+      <p>拾光簿没有账号体系，无需登录。我们不向自有服务器发送你的个人资料、导入文件、工具存档、使用记录或设备标识符，也不接入行为统计 SDK。</p>
+    </section>
+
+    <section class="card">
+      <h2>二、数据只留在你的设备上</h2>
+      <ul>
+        <li><strong>包与存档</strong>：导入的 HTML / zip / .sgb 文件、工具内的待办、番茄钟记录、草稿与运行诊断报告，均保存在本机 App 沙箱中；卸载 App 即同步删除。</li>
+        <li><strong>本地隔离</strong>：每个网页包在独立本地端口与独立的存储空间运行，并拦截全部对外网络请求。</li>
+        <li><strong>主动备份与分享</strong>：仅在你点击「导出全部备份」或「分享工具包」时，App 才在本地生成压缩包并交给系统分享面板，由你自行决定去向。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>三、系统权限说明（仅在你主动触发时调用）</h2>
+      <ul>
+        <li><strong>相册读取</strong>：仅在你点击图像工具中的「选择图片」时打开系统选择器，仅读取你勾选的照片，不遍历或上传相册。</li>
+        <li><strong>相册写入</strong>：仅在你点击「保存到相册」时以仅新增方式写入，不修改或删除已有照片。</li>
+        <li><strong>相机 / 麦克风</strong>：仅在图片选择器内主动拍照/录屏时调用；手电筒工具仅控制补光灯，不采集画面。</li>
+        <li><strong>剪贴板</strong>：仅在你点击「复制」时写入；读取仅发生在你主动点击「粘贴 HTML」导入时。</li>
+        <li><strong>文字识别（OCR）</strong>：通过 iOS 系统 Vision 框架在设备本地完成，图片不出设备。</li>
+        <li><strong>闹钟（AlarmKit）、通知与实时活动</strong>：仅在你开启番茄钟倒计时或设置页自检提醒时在本地排程，不经过服务器。</li>
+        <li><strong>小组件（App Group）</strong>：待办摘要与专注时长写入本机共享容器，仅供桌面与锁屏小组件读取。</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>四、关于广告与个性化推荐</h2>
+      <p>2.0 离线版默认未接入广告 SDK，也不采集广告标识符（IDFA）。</p>
+      <p>若后续版本接入穿山甲（巨量引擎）广告 SDK 用于免费运营，我们将在 SDK 初始化前先征得你的隐私同意，不请求 IDFA，并在「设置 → 广告」提供随时可关闭的「个性化广告推荐」开关，同时同步更新本政策披露第三方 SDK 信息。</p>
+    </section>
+
+    <section class="card">
+      <h2>五、联系我们</h2>
+      <p>如对本隐私政策或数据处理有任何疑问，请通过 <a href="support.html">技术支持页</a>、邮件 <a href="mailto:52071471@qq.com">52071471@qq.com</a> 或 App Store 页面的开发者联系方式与我们联系。</p>
+    </section>
+  </main>
+
+  <main id="content-en" hidden>
+    <section class="card">
+      <h2>Overview</h2>
+      <p>SGB (Bundle ID: com.mofan.PictureManager) is an offline HTML organizer and local utility toolkit. No account is required, no user files are uploaded, and all built-in tools and imported packages run locally on your device.</p>
+    </section>
+
+    <section class="card">
+      <h2>1. Data We Do Not Collect</h2>
+      <p>SGB does not require registration or login. We do not collect or transmit your files, tool states, usage analytics, or personal identifiers to any server.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. On-Device Storage & Isolation</h2>
+      <ul>
+        <li><strong>Local Sandbox</strong>: Imported HTML / zip / .sgb packages, tool states (todos, timer logs, drafts), and diagnostic reports stay inside the app sandbox on your device and are removed if you uninstall the app.</li>
+        <li><strong>Offline Runtime</strong>: Each package runs on an isolated localhost port with its own website data store, and external network requests are blocked.</li>
+        <li><strong>User-Initiated Exports</strong>: Backups and .sgb shares are generated locally only when you explicitly tap Export or Share.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Device Permissions (On Demand Only)</h2>
+      <ul>
+        <li><strong>Photos (Read / Add)</strong>: Accessed only when you choose images or save results in image utilities.</li>
+        <li><strong>Camera / Microphone</strong>: Used only for optional camera capture inside the photo picker or controlling the flashlight torch without recording video.</li>
+        <li><strong>Pasteboard</strong>: Written only when you tap Copy; read only when you explicitly tap Paste HTML.</li>
+        <li><strong>On-Device OCR</strong>: Performed locally via Apple Vision; images never leave your device.</li>
+        <li><strong>Alarms (AlarmKit), Notifications & Live Activities</strong>: Scheduled locally only when you start a Pomodoro timer or run a self-test.</li>
+        <li><strong>Widgets (App Group)</strong>: Stores local summary data solely to render your Home and Lock Screen widgets.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Advertising</h2>
+      <p>Version 2.0 ships without third-party ad SDKs and does not request IDFA. If a future release integrates an ad SDK, it will only initialize after user consent and will respect the Personalized Ads toggle in Settings, with this policy updated beforehand.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Contact</h2>
+      <p>For privacy inquiries, please reach out via our <a href="support.html">Support Page</a>, email <a href="mailto:52071471@qq.com">52071471@qq.com</a>, or the developer contact listed on the App Store.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>拾光簿 · SGB</span>
+    <span><a href="support.html">技术支持 / Support</a></span>
+  </footer>
+</div>
+<script>
+(function () {
+  var btns = document.querySelectorAll('.lang button');
+  var zh = document.getElementById('content-zh');
+  var en = document.getElementById('content-en');
+  var title = document.getElementById('pageTitle');
+  var meta = document.getElementById('pageMeta');
+  function setLang(l) {
+    var isEn = l === 'en';
+    zh.hidden = isEn;
+    en.hidden = !isEn;
+    title.textContent = isEn ? 'SGB · Privacy Policy' : '拾光簿 · 隐私政策';
+    meta.textContent = isEn ? 'Updated: 2026-12-15 · Version 2.0' : '更新日期：2026-12-15 · 适用版本：2.0';
+    document.title = isEn ? 'Privacy Policy · SGB' : '隐私政策 · 拾光簿';
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang') === l); });
+  }
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+  });
+})();
+</script>
+</body>
+</html>
